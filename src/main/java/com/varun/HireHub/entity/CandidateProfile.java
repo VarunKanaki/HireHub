@@ -41,9 +41,6 @@ public class CandidateProfile extends BaseEntity {
     @Column(name = "notice_period_days")
     private Integer noticePeriodDays;
 
-    @Column(name = "highest_qualification", length = 100)
-    private String highestQualification;
-
     @Column(name = "current_location", length = 100)
     private String currentLocation;
 
